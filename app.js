@@ -103,7 +103,8 @@
     let out = text;
     const sorted = PHRASES.slice().sort((a, b) => b.ko.length - a.ko.length);
     for (const p of sorted) out = out.split(p.ko).join(p[lang]);
-    out = out.replace(/(\d),?(\d{3})/g, '$1$2');
+    out = out.replace(/(\d)\s?(KRW|ウォン|韩元)/g, '$1 $2');
+    out = out.replace(/\s{2,}/g, ' ').trim();
     return out;
   }
 
