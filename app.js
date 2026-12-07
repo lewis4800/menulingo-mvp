@@ -567,11 +567,18 @@
     copyText(text);
     if (!preview && ig) window.open(igUrl(ig), '_blank', 'noopener');
     const modal = $('#bookModal');
-    $('#modalTitle').textContent = t.formTitle;
-    $('#modalHelp').textContent = preview ? t.copied : t.formHelp;
+    if (preview) {
+      $('#modalTitle').textContent = '손님에게 전송될 예약 문구';
+      $('#modalHelp').textContent = '예약 문구를 복사했습니다. 실제 손님 화면에서는 인스타 DM이 함께 열립니다.';
+      $('#modalCopy').textContent = '다시 복사';
+      $('#modalGo').textContent = ig ? '인스타 DM 열기 ↗' : 'WhatsApp 열기 ↗';
+    } else {
+      $('#modalTitle').textContent = t.formTitle;
+      $('#modalHelp').textContent = t.formHelp;
+      $('#modalCopy').textContent = t.copy;
+      $('#modalGo').textContent = ig ? 'Open Instagram DM ↗' : 'WhatsApp ↗';
+    }
     $('#modalText').textContent = text;
-    $('#modalCopy').textContent = t.copy;
-    $('#modalGo').textContent = ig ? 'Open Instagram DM ↗' : 'WhatsApp ↗';
     $('#modalGo').dataset.href = ig ? mapsUrlSafe(ig) : (cleanPhone(s.whatsapp) ? 'https://wa.me/' + cleanPhone(s.whatsapp) : '');
     modal.hidden = false;
     toast(t.copied);
