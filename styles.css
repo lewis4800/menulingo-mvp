@@ -413,9 +413,7 @@ body.customer-mode{background:#e9e3d6}
   .hero h1{font-size:31px; letter-spacing:-.03em}
   .hero-art{height:360px}
   .mini-poster{width:232px}
-  .chip-en{top:18px; right:0}
-  .chip-jp{bottom:96px; left:-2px}
-  .chip-cn{bottom:16px; right:0}
+  .float-chip{display:none}
   .lead{font-size:14.5px}
   .hero-facts{grid-template-columns:1fr; gap:10px}
   .hero-facts li{flex-direction:row; justify-content:space-between; align-items:baseline; border-bottom:1px dotted var(--line); padding-bottom:8px}
