@@ -417,11 +417,6 @@ body.customer-mode{background:#e9e3d6}
   .lead{font-size:14.5px}
   .hero-facts{grid-template-columns:1fr; gap:10px}
   .hero-facts li{flex-direction:row; justify-content:space-between; align-items:baseline; border-bottom:1px dotted var(--line); padding-bottom:8px}
-  .hero-art{height:330px}
-  .mini-poster{width:250px; padding:18px 16px 14px}
-  .chip-jp{top:110px}
-  .chip-cn{bottom:26px}
-  .float-chip{font-size:11px; padding:7px 11px}
   .section-head h2{font-size:28px}
   .field-grid{grid-template-columns:1fr}
   .item-main{grid-template-columns:minmax(0,1fr) 92px 68px 26px; gap:6px}
