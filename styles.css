@@ -349,6 +349,7 @@ h1,h2,h3,h4,p{margin:0}
 .ml-btn-primary{background:var(--ac); color:#fff; box-shadow:0 10px 22px -14px rgba(0,0,0,.6)}
 .ml-btn-primary:active{filter:brightness(.95)}
 .ml-btn-row{display:grid; grid-template-columns:1fr 1fr; gap:7px}
+.ml-btn-row .ml-btn:last-child:nth-child(odd){grid-column:span 2}
 .ml-btn-outline{background:#fffdf8; border-color:#ddd5c4; color:#3a3429; font-weight:600}
 .ml-btn svg{width:14px; height:14px; flex:0 0 auto}
 .ml-foot{padding:6px 16px 18px; text-align:center; font-size:9px; color:#a79f8e; letter-spacing:.02em}
