@@ -127,7 +127,7 @@ h1,h2,h3,h4,p{margin:0}
 .section-head p:not(.kicker){color:var(--muted); font-size:14px; line-height:1.65}
 
 /* ── demos ───────────────────────────────── */
-.demos{padding-top:26px; padding-bottom:20px}
+.demos{padding-top:26px; padding-bottom:20px; scroll-margin-top:80px}
 .demo-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
 .demo-card{
   text-align:left; background:var(--paper); border:1px solid var(--line); border-radius:var(--r);
@@ -145,7 +145,7 @@ h1,h2,h3,h4,p{margin:0}
 .demo-go{margin-top:12px; font-size:12.5px; font-weight:600; color:var(--accent)}
 
 /* ── studio ──────────────────────────────── */
-.studio{padding-top:56px; padding-bottom:20px}
+.studio{padding-top:56px; padding-bottom:20px; scroll-margin-top:80px}
 .studio-grid{display:grid; grid-template-columns:minmax(0,1fr) 400px; gap:26px; align-items:start}
 .editor{display:flex; flex-direction:column; gap:16px; min-width:0}
 .card{
@@ -253,7 +253,7 @@ h1,h2,h3,h4,p{margin:0}
 .rate-note{font-size:11px; color:var(--muted)}
 
 /* ── deliver ─────────────────────────────── */
-.deliver{padding-top:64px; padding-bottom:40px}
+.deliver{padding-top:64px; padding-bottom:40px; scroll-margin-top:80px}
 .deliver-grid{display:grid; grid-template-columns:1.05fr 1fr 1fr; gap:16px; align-items:start}
 .out-card{display:flex; flex-direction:column; gap:0; height:100%}
 .out-head{display:flex; align-items:center; gap:10px; margin-bottom:10px}

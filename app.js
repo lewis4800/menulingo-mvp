@@ -407,7 +407,7 @@
     $('#bioText').value = bio;
     $('#bioCount').textContent = bio.length + '/150';
     let name = (state.nameEn || state.nameKo) + ' | ' + (state.industry === 'hair' ? 'Hair' : state.industry === 'nail' ? 'Nails' : 'Korean Food');
-    if (name.length > 30) name = name.slice(0, 30);
+    if (name.length > 30) name = (state.nameEn || state.nameKo).slice(0, 30).trim();
     $('#bioName').value = name;
     $('#bioNameCount').textContent = name.length + '/30';
   }
@@ -581,7 +581,7 @@
     $('#modalText').textContent = text;
     $('#modalGo').dataset.href = ig ? mapsUrlSafe(ig) : (cleanPhone(s.whatsapp) ? 'https://wa.me/' + cleanPhone(s.whatsapp) : '');
     modal.hidden = false;
-    toast(t.copied);
+    toast(preview ? '예약 문구를 복사했습니다.' : t.copied);
   }
   function mapsUrlSafe(ig) { return 'https://ig.me/m/' + encodeURIComponent(ig); }
 
