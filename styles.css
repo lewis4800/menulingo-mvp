@@ -394,7 +394,7 @@ body.customer-mode{background:#e9e3d6}
   .hero-art{height:380px; order:2}
   .hero-facts{max-width:560px}
   .studio-grid{grid-template-columns:1fr}
-  .preview-col{position:static; order:-1; margin-bottom:6px}
+  .preview-col{position:static; margin-top:6px}
   .phone{max-width:340px}
   .phone-screen{height:560px}
 }

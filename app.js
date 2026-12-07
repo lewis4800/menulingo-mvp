@@ -285,7 +285,7 @@
         ${secondary.length ? `<div class="ml-btn-row">${secondary.slice(0, 2).join('')}</div>` : ''}
         ${secondary.length > 2 ? `<div class="ml-btn-row">${secondary.slice(2, 4).join('')}</div>` : ''}
       </div>
-      <div class="ml-foot">${esc(t.builtWith)} · <a href="${esc(BASE_URL)}">Create yours ↗</a></div>
+      <div class="ml-foot">${esc(t.builtWith)} · <a href="${esc(BASE_URL)}">${lang === 'jp' ? 'メニューを作る ↗' : lang === 'cn' ? '制作菜单 ↗' : 'Create yours ↗'}</a></div>
     </div>`;
   }
 
