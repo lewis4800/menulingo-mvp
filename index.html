@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MenuLingo — 외국인 손님용 다국어 메뉴판·DM 예약 빌더</title>
+<meta name="description" content="미용실·네일샵·식당 사장님이 한국어 메뉴만 입력하면 영어·일본어·중국어 모바일 메뉴판, QR 포스터, 인스타 DM 예약 문구가 10초 만에 만들어집니다. 설치·로그인 없이 링크 하나로 공유.">
+<meta name="keywords" content="다국어 메뉴판, 외국인 손님, 미용실 영어 메뉴, 네일샵 메뉴판, 인스타 DM 예약, QR 메뉴판, K-beauty salon menu, Korean restaurant English menu">
+<link rel="canonical" href="https://lewis4800.github.io/menulingo-mvp/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MenuLingo">
+<meta property="og:title" content="MenuLingo — 외국인 손님용 다국어 메뉴판·DM 예약 빌더">
+<meta property="og:description" content="한국어 메뉴 입력 → 영어·일본어·중국어 메뉴판 + 매장 QR 포스터 + 인스타 DM 예약 문구까지 10초.">
+<meta property="og:url" content="https://lewis4800.github.io/menulingo-mvp/">
+<meta property="og:image" content="https://lewis4800.github.io/menulingo-mvp/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MenuLingo — 외국인 손님용 다국어 메뉴판·DM 예약 빌더">
+<meta name="twitter:description" content="한국어 메뉴 입력 → EN·JP·CN 메뉴판, QR 포스터, 인스타 DM 예약 문구까지 10초.">
+<meta name="twitter:image" content="https://lewis4800.github.io/menulingo-mvp/assets/og.png">
+<meta name="theme-color" content="#17150f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "MenuLingo",
+  "url": "https://lewis4800.github.io/menulingo-mvp/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "inLanguage": ["ko", "en", "ja", "zh"],
+  "description": "한국어 메뉴만 입력하면 영어·일본어·중국어 모바일 메뉴판, 매장 QR 포스터, 인스타 DM 예약 문구를 만들어 주는 무료 웹앱.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "creator": { "@type": "Organization", "name": "Redtable", "email": "polo4800@naver.com" }
+}
+</script>
+</head>
+<body>
+
+<div id="builderRoot">
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="./" aria-label="MenuLingo home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6.5h16M4 12h10M4 17.5h7"/><circle cx="18.5" cy="16.5" r="3.2"/></svg>
+      </span>
+      <span class="brand-word">MenuLingo</span>
+    </a>
+    <nav class="topnav">
+      <a href="#demos">데모</a>
+      <a href="#studio">만들기</a>
+      <a href="#deliver">공유·QR</a>
+    </nav>
+    <a class="btn btn-dark btn-sm" href="#studio">무료로 만들기</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> For hair salons · nail studios · local kitchens</p>
+      <h1>외국인 손님은<br><em>메뉴판</em>에서 막힙니다.</h1>
+      <p class="lead">네이버 예약은 본인인증에 막히고, 인스타에는 한글 메뉴뿐.<br class="wide-only">
+        한국어 메뉴만 입력하면 <strong>영어·일본어·중국어 메뉴판</strong>, <strong>매장 QR 포스터</strong>, <strong>DM 예약 문구</strong>까지 10초 만에 나옵니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="#studio">내 매장 메뉴판 만들기 <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="#demos">3초 데모 보기</a>
+      </div>
+      <ul class="hero-facts">
+        <li><b>설치·로그인 없음</b><span>링크 하나로 공유·QR 인쇄</span></li>
+        <li><b>번역 63종 사전</b><span>펌·네일·한식 표준 표기</span></li>
+        <li><b>환율 자동 병기</b><span>$ · JP¥ · CN¥ 참고가</span></li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="poster-tilt">
+        <div class="mini-poster">
+          <div class="mp-top">SALON DE BOM <span>MYEONGDONG</span></div>
+          <div class="mp-lines">
+            <div><span>Layered Perm</span><b>₩45,000</b></div>
+            <div><span>Scalp Spa</span><b>₩35,000</b></div>
+            <div><span>Women's Cut</span><b>₩30,000</b></div>
+          </div>
+          <div class="mp-qr">
+            <svg viewBox="0 0 29 29" shape-rendering="crispEdges"><rect width="29" height="29" fill="#fff"/><path fill="#17150f" d="M0 0h7v7H0zM22 0h7v7h-7zM0 22h7v7H0zM2 2h3v3H2zM24 2h3v3h-3zM2 24h3v3H2zM9 1h2v2H9zM13 1h1v3h-1zM16 0h2v2h-2zM19 1h1v2h-1zM9 4h1v2H9zM12 4h3v1h-3zM17 3h2v2h-2zM9 7h2v1H9zM13 6h1v3h-1zM16 7h1v2h-1zM19 6h2v2h-2zM1 9h2v2H1zM4 10h2v1H4zM7 9h1v2H7zM10 9h3v1h-3zM15 9h1v3h-1zM18 10h2v2h-2zM21 9h2v1h-2zM25 9h1v2h-1zM27 10h1v2h-1zM0 13h2v1H0zM3 12h3v2H3zM8 12h2v2H8zM11 13h2v1h-2zM14 12h1v2h-1zM17 13h2v2h-2zM21 12h1v3h-1zM23 13h2v1h-2zM26 12h2v2h-2zM9 15h2v2H9zM13 15h3v1h-3zM18 15h1v2h-1zM20 16h2v1h-2zM24 15h2v2h-2zM27 15h1v2h-1zM1 17h2v2H1zM5 16h1v3H5zM8 17h2v1H8zM12 17h1v2h-1zM15 17h1v2h-1zM19 18h2v1h-2zM23 17h1v3h-1zM26 18h1v1h-1zM3 20h1v2H3zM6 19h2v1H6zM10 19h2v2h-2zM14 20h2v1h-2zM17 20h1v2h-1zM20 20h2v1h-2zM24 20h1v2h-1zM27 20h1v1h-1zM9 23h2v1H9zM12 22h1v3h-1zM15 23h2v2h-2zM19 23h1v2h-1zM21 22h2v1h-2zM25 22h2v2h-2zM9 26h2v2H9zM13 25h2v2h-2zM17 25h1v2h-1zM19 27h2v1h-2zM23 25h1v2h-1zM26 26h2v2h-2z"/></svg>
+          </div>
+          <div class="mp-foot">EN · 日本語 · 中文</div>
+        </div>
+      </div>
+      <div class="float-chip chip-en">English menu <b>✓</b></div>
+      <div class="float-chip chip-jp">日本語メニュー <b>✓</b></div>
+      <div class="float-chip chip-cn">中文菜单 <b>✓</b></div>
+    </div>
+  </section>
+
+  <section id="demos" class="demos wrap">
+    <div class="section-head">
+      <p class="kicker">01 — Instant demo</p>
+      <h2>업종을 고르면 3초 만에 완성됩니다</h2>
+      <p>실제 매장처럼 채워 둔 예시입니다. 눌러서 손님 화면을 확인한 뒤, 내 매장 정보로 바꾸세요.</p>
+    </div>
+    <div class="demo-grid">
+      <button class="demo-card" data-preset="hair">
+        <span class="demo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.2 7.6 20 19M8.2 16.4 20 5"/></svg>
+        </span>
+        <span class="demo-tag">Hair salon</span>
+        <strong>명동 헤어살롱</strong>
+        <span class="demo-sub">레이어드펌 · 두피스파 · 커트</span>
+        <span class="demo-go">데모 열기 →</span>
+      </button>
+      <button class="demo-card" data-preset="nail">
+        <span class="demo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c-2.2 0-3.6 1.6-3.6 3.8v8.4c0 2.7 1.6 4.8 3.6 4.8s3.6-2.1 3.6-4.8V6.8C15.6 4.6 14.2 3 12 3Z"/><path d="M8.4 12.5h7.2"/></svg>
+        </span>
+        <span class="demo-tag">Nail &amp; lash</span>
+        <strong>성수 네일·속눈썹</strong>
+        <span class="demo-sub">젤네일 · 래시 익스텐션 · 왁싱</span>
+        <span class="demo-go">데모 열기 →</span>
+      </button>
+      <button class="demo-card" data-preset="food">
+        <span class="demo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h16a8 8 0 0 1-8 8 8 8 0 0 1-8-8Z"/><path d="M9 7c0-1.5 1-2 1-3M13 7c0-1.5 1-2 1-3"/><path d="M3 21h18"/></svg>
+        </span>
+        <span class="demo-tag">Restaurant &amp; café</span>
+        <strong>홍대 로컬 식당</strong>
+        <span class="demo-sub">비빔밥 · 김치찌개 · 크로플</span>
+        <span class="demo-go">데모 열기 →</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="studio" class="studio wrap">
+    <div class="section-head">
+      <p class="kicker">02 — Your menu</p>
+      <h2>한국어로만 적으세요. 나머지는 자동입니다.</h2>
+    </div>
+
+    <div class="studio-grid">
+      <div class="editor">
+
+        <section class="card">
+          <div class="card-head">
+            <h3>매장 정보</h3>
+            <span class="pill" id="industryPill">헤어살롱</span>
+          </div>
+
+          <div class="field-grid">
+            <label class="field full">
+              <span>업종</span>
+              <select id="industry">
+                <option value="hair">헤어살롱</option>
+                <option value="nail">네일 · 래시 스튜디오</option>
+                <option value="food">식당 · 카페</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>매장명 (한국어)</span>
+              <input id="nameKo" type="text" placeholder="예) 살롱 드 봄 명동" autocomplete="off">
+            </label>
+            <label class="field">
+              <span>매장명 (영문)</span>
+              <input id="nameEn" type="text" placeholder="Salon de Bom Myeongdong" autocomplete="off">
+            </label>
+            <label class="field">
+              <span>지역 (영문)</span>
+              <input id="area" type="text" placeholder="Myeongdong, Seoul" autocomplete="off">
+            </label>
+            <label class="field">
+              <span>인스타그램 핸들</span>
+              <div class="input-prefix"><span>@</span><input id="instagram" type="text" placeholder="salon.de.bom" autocomplete="off"></div>
+            </label>
+            <label class="field">
+              <span>전화번호</span>
+              <input id="phone" type="tel" placeholder="+82 10-0000-0000" autocomplete="off">
+            </label>
+            <label class="field">
+              <span>왓츠앱 번호 <small>(국가번호 포함)</small></span>
+              <input id="whatsapp" type="tel" placeholder="821000000000" autocomplete="off">
+            </label>
+            <label class="field">
+              <span>카카오톡 채널 URL <small>(선택)</small></span>
+              <input id="kakaoUrl" type="url" placeholder="https://pf.kakao.com/_xxxx" autocomplete="off">
+            </label>
+            <label class="field full">
+              <span>주소 (한국어, 구글지도 검색용)</span>
+              <input id="address" type="text" placeholder="서울 중구 명동8나길 12, 2층" autocomplete="off">
+            </label>
+            <label class="field full">
+              <span>영업시간</span>
+              <input id="hours" type="text" placeholder="Tue–Sun 10:00–20:00 (Closed Mon)" autocomplete="off">
+            </label>
+          </div>
+
+          <details class="more">
+            <summary>소개 문구 · 강조 색 (선택)</summary>
+            <div class="field-grid">
+              <label class="field full"><span>소개 (영어)</span><input id="introEn" type="text" placeholder="K-beauty hair salon for international guests…"></label>
+              <label class="field full"><span>소개 (일본어)</span><input id="introJp" type="text" placeholder="海外のお客様のためのヘアサロン…"></label>
+              <label class="field full"><span>소개 (중국어)</span><input id="introCn" type="text" placeholder="为海外客人打造的沙龙…"></label>
+            </div>
+            <div class="swatches" id="swatches">
+              <span class="swatch-label">강조 색</span>
+              <button type="button" class="swatch" data-color="#7d3a52" style="--c:#7d3a52" aria-label="plum"></button>
+              <button type="button" class="swatch" data-color="#b04a66" style="--c:#b04a66" aria-label="rose"></button>
+              <button type="button" class="swatch" data-color="#a9502f" style="--c:#a9502f" aria-label="terracotta"></button>
+              <button type="button" class="swatch" data-color="#2f5d50" style="--c:#2f5d50" aria-label="green"></button>
+              <button type="button" class="swatch" data-color="#1f2a44" style="--c:#1f2a44" aria-label="navy"></button>
+              <label class="swatch custom"><input type="color" id="accentColor" value="#7d3a52" aria-label="custom color"></label>
+            </div>
+          </details>
+        </section>
+
+        <section class="card">
+          <div class="card-head">
+            <h3>시술 · 메뉴</h3>
+            <span class="count" id="itemCount">8개</span>
+          </div>
+          <p class="card-help">이름을 입력하면 63종 사전에서 영어·일본어·중국어 표기를 찾아 붙입니다. 사전에 없으면 직접 수정할 수 있어요.</p>
+          <div id="itemList" class="item-list"></div>
+          <button type="button" class="btn btn-dashed" id="addItem">+ 시술·메뉴 추가</button>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h3>안내 · 주의사항</h3></div>
+          <p class="card-help">외국인이 가장 먼저 확인하는 예약금·노쇼·결제 정보입니다. 켜 둔 항목만 손님 화면에 나옵니다.</p>
+          <div id="noticeList" class="notice-list"></div>
+          <label class="field full mt">
+            <span>추가 안내 <small>(영문으로 입력하면 손님이 바로 읽습니다)</small></span>
+            <input id="extraNotice" type="text" placeholder="Last order 21:20 · No MSG added">
+          </label>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h3>미리보기 설정</h3></div>
+          <div class="preview-settings">
+            <label class="switch-row">
+              <span>가격 환산 병기 <small>₩45,000 → ≈ $33 · JP¥4,950 · CN¥240</small></span>
+              <input type="checkbox" id="currencyToggle" class="switch">
+            </label>
+            <p class="rate-note">참고 환율 1,380원/$ · 100JPY=910원 · 190원/CNY (결제는 매장 기준)</p>
+          </div>
+        </section>
+      </div>
+
+      <aside class="preview-col">
+        <div class="preview-head">
+          <div class="tabs" id="previewTabs" role="tablist" aria-label="language">
+            <button class="tab is-on" data-lang="en" role="tab">EN</button>
+            <button class="tab" data-lang="jp" role="tab">日本語</button>
+            <button class="tab" data-lang="cn" role="tab">中文</button>
+          </div>
+          <button class="btn btn-ghost btn-xs" id="openCustomer" type="button">크게 보기 ↗</button>
+        </div>
+        <div class="phone">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <div class="phone-screen" id="phoneScreen"></div>
+        </div>
+        <p class="preview-hint">손님이 보는 화면 그대로입니다. 언어 탭·환산 토글·예약 버튼이 실제로 동작해요.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="deliver" class="deliver wrap">
+    <div class="section-head">
+      <p class="kicker">03 — Put it everywhere</p>
+      <h2>링크 · QR · 인스타 바이오까지</h2>
+      <p>만든 메뉴판은 서버 없이 링크 안에 저장됩니다. 인스타 프로필 링크·DM·QR 포스터 어디에 붙여도 그대로 열립니다.</p>
+    </div>
+
+    <div class="deliver-grid">
+      <article class="card out-card">
+        <div class="out-head"><span class="out-num">A</span><h3>메뉴판 공유 링크</h3></div>
+        <p class="card-help">외국인 손님에게 보낼 주소입니다. 새 탭에서 열면 고객용 메뉴판으로 바로 뜹니다.</p>
+        <div class="copy-row">
+          <input id="shareUrl" type="text" readonly value="">
+          <button class="btn btn-dark btn-sm" id="copyLink" type="button">복사</button>
+        </div>
+        <div class="out-actions">
+          <button class="btn btn-ghost btn-sm" id="openLink" type="button">새 탭에서 열기 ↗</button>
+        </div>
+        <p class="out-note" id="linkLength"></p>
+      </article>
+
+      <article class="card out-card">
+        <div class="out-head"><span class="out-num">B</span><h3>매장 비치용 QR 포스터</h3></div>
+        <p class="card-help">출력해서 카운터·거울·테이블에 붙이세요. 1080×1350 PNG.</p>
+        <div class="qr-preview"><canvas id="posterCanvas" width="1080" height="1350" aria-label="QR poster preview"></canvas></div>
+        <div class="out-actions">
+          <button class="btn btn-accent btn-sm" id="downloadPoster" type="button">QR 포스터 PNG 다운로드</button>
+        </div>
+      </article>
+
+      <article class="card out-card">
+        <div class="out-head"><span class="out-num">C</span><h3>인스타 프로필 · 바이오</h3></div>
+        <p class="card-help">외국인이 검색할 영문 키워드와 DM 예약 문구를 자동으로 만듭니다.</p>
+        <div class="bio-box">
+          <label class="bio-label">프로필 이름 <span id="bioNameCount">0/30</span></label>
+          <div class="copy-mini">
+            <input id="bioName" type="text" readonly>
+            <button class="btn btn-ghost btn-xs" data-copy="bioName" type="button">복사</button>
+          </div>
+          <label class="bio-label">바이오 <span id="bioCount">0/150</span></label>
+          <textarea id="bioText" readonly rows="6"></textarea>
+          <div class="out-actions">
+            <button class="btn btn-ghost btn-sm" data-copy="bioText" type="button">바이오 전체 복사</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-in">
+      <div>
+        <p class="kicker light">Do it for me</p>
+        <h2>인스타 해외마케팅·릴스·구글지도 세팅까지<br>맡기고 싶다면?</h2>
+        <p>다국어 메뉴판 설치, 인스타 릴스 기획, 구글 지도·리뷰 세팅, 중국어·일본어 현지화까지 한 번에 정리해 드립니다.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-light" href="https://kmong.com/@Lewis중국어현지화" target="_blank" rel="noopener">크몽에서 상담하기 <span class="arrow">→</span></a>
+        <a class="btn btn-outline-light" href="mailto:polo4800@naver.com?subject=MenuLingo%20%EB%A9%94%EB%89%B4%ED%8C%90%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98">polo4800@naver.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div class="brand small"><span class="brand-word">MenuLingo</span></div>
+    <p>서버 없이 링크에 저장되는 다국어 메뉴판 빌더 · Redtable</p>
+    <p class="foot-links"><a href="#studio">만들기</a><a href="https://kmong.com/@Lewis중국어현지화" target="_blank" rel="noopener">크몽</a><a href="mailto:polo4800@naver.com">이메일</a></p>
+  </div>
+</footer>
+
+</div><!-- /builderRoot -->
+
+<main id="customerRoot" hidden></main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="bookModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-x" id="modalClose" aria-label="close">×</button>
+    <h3 id="modalTitle">Your booking message</h3>
+    <p id="modalHelp">We copied it. Paste it into the Instagram DM that just opened.</p>
+    <pre id="modalText"></pre>
+    <div class="modal-actions">
+      <button class="btn btn-dark btn-sm" id="modalCopy" type="button">Copy again</button>
+      <button class="btn btn-ghost btn-sm" id="modalGo" type="button">Open Instagram DM ↗</button>
+    </div>
+  </div>
+</div>
+
+<script src="qrcode.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
