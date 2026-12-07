@@ -117,8 +117,8 @@ h1,h2,h3,h4,p{margin:0}
 }
 .float-chip b{color:#2f7a4f; font-size:11px}
 .chip-en{top:42px; right:8px}
-.chip-jp{top:auto; bottom:118px; left:-6px}
-.chip-cn{bottom:60px; right:24px}
+.chip-jp{top:auto; bottom:118px; left:-30px}
+.chip-cn{bottom:56px; right:-16px}
 
 /* ── section heads ───────────────────────── */
 .section-head{max-width:640px; margin-bottom:30px}
